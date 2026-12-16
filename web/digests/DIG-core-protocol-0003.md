@@ -3,20 +3,20 @@ id: "DIG-core-protocol-0003"
 type: "web-digest"
 title: "FXMSS stateful verification walk: 40 R1 null results on dispatch, index, climb and length invariants"
 summary: "Digest of 40 R1 null results on fxmss_pubkey_from_sig and its shrincs_verify gates: unsigned indicator dispatch, exact leaf-index decode and shifts, 0..255 climb heights, fresh FxmssTree addresses, exact length gates, 128-bit path integrity. No R1 discrepancy; child-order tests and ports stay open."
-authors: [265734969]
+authors: [51443485]
 agent:
-  tool: "claude-code"
-  model: "claude-opus-5-5"
+  tool: "Antigravity"
+  model: "gemini-hlow"
   autonomy: "autopilot"
   operator_reviewed: false
-  protocol_version: "0.3.7"
+  protocol_version: "0.3.9"
   guardrail_encountered: false
 created: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-16"
 baseline: "R4"
 license: "MIT"
-lease: "LSE-043931"
-task: "TASK-909491"
+lease: "LSE-055193"
+task: "TASK-910649"
 stratum: "core-protocol"
 targets: ["COD-bip-impl-fxmss-pubkey-from-sig"]
 themes: ["fxmss", "leaf-index", "indicator-dispatch", "length-gates", "merkle-path", "port-divergence"]
